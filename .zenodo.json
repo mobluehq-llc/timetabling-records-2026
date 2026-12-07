@@ -1,0 +1,13 @@
+{
+  "title": "New best solutions for three timetabling benchmarks: IHTC 2024 i06 (10,669), i11 (25,934) and PESPlib BL1 (6,133,852)",
+  "upload_type": "dataset",
+  "description": "<p>Three solutions that beat the best values listed on two public benchmark boards (lower is better): IHTC 2024 hospital timetabling instance i06, 10,669 (was 10,671), and i11, 25,934 (was 25,938), previous best by Ahssinou, Caye, Gawas, Nikzad and Pinçon; and PESPlib periodic timetabling instance BL1, 6,133,852 (was 6,134,104, Ramos). They were found with AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The IHTC solutions were checked with the official validator; the solution files are included.</p>",
+  "creators": [{"name": "Faust, Adam", "affiliation": "MOBLUEHQ, Inc."}],
+  "license": "cc-by-4.0",
+  "keywords": ["timetabling", "hospital scheduling", "periodic event scheduling", "benchmark", "operations research"],
+  "related_identifiers": [
+    {"identifier": "https://ihtc2024.github.io/ihtp/index.html", "relation": "isSupplementTo"},
+    {"identifier": "https://timpasslib.aalto.fi/pesplib.html", "relation": "isSupplementTo"}
+  ],
+  "version": "v1.0"
+}

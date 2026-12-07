@@ -1,0 +1,28 @@
+# New best solutions for three timetabling benchmarks
+
+Three solutions that beat the best values listed on two public benchmark boards. Lower is better on both.
+
+| Benchmark | Instance | Previous best | This record |
+|---|---|---|---|
+| IHTC 2024 hospital timetabling (IHTP) | i06 | 10,671 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **10,669** |
+| IHTC 2024 hospital timetabling (IHTP) | i11 | 25,938 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **25,934** |
+| PESPlib periodic timetabling | BL1 | 6,134,104 (Ramos) | **6,133,852** |
+
+"Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026.
+
+## How they were found
+
+With AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The solutions have been sent to both boards' maintainers.
+
+## Check it yourself
+
+- **IHTP:** `solutions/sol_i06.json` and `solutions/sol_i11.json` are in the competition's JSON format. Score them with the official validator (IHTP_Validator.cc, on the competition site) and the public instances; it reports 0 violations and total costs 10669 and 25934.
+- **PESPlib:** `solutions/BL1-6133852.sol` uses the same format as the published BL1 solutions: one `activity; duration` line per activity, period 60. The objective is the weighted slack, sum of weight × (duration − lower bound), which is 6,133,852. It was checked by a separate program against the BL1 instance from PESPlib Set-02.
+
+## Credit
+
+IHTC 2024 instances and validator: Ceschia, Rosati, Schaerf, Smet, Vanden Berghe and Zanazzo (CC BY 4.0). PESPlib: Goerigk and Schöbel; previous BL1 solution by Ramos.
+
+## Author and licence
+
+Adam Faust, MOBLUEHQ, Inc. Solution files released under CC-BY-4.0.
