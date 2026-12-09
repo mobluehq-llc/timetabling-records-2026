@@ -8,12 +8,16 @@ Solutions that beat the best values listed on two public benchmark boards. Lower
 | IHTC 2024 hospital timetabling (IHTP) | i11 | 25,938 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **25,934** |
 | IHTC 2024 hospital timetabling (IHTP) | i04 | 1,865 (Lajçi, Sylejmani) | **1,864** |
 | IHTC 2024 hospital timetabling (IHTP) | i09 | 6,517 (Lajçi, Sylejmani) | **6,516** |
+| IHTC 2024 hospital timetabling (IHTP) | i14 | 9,333 (Lajçi, Sylejmani) | **9,321** |
+| IHTC 2024 hospital timetabling (IHTP) | i15 | 12,251 (Lajçi, Sylejmani) | **12,246** |
+| IHTC 2024 hospital timetabling (IHTP) | i17 | 39,685 (Anot) | **39,675** |
 | IHTC 2024 hospital timetabling (IHTP) | i18 | 37,617 (Kratz, Pfau, Zschaler, Kosiol, Schürr) | **37,614** |
 | IHTC 2024 hospital timetabling (IHTP) | i19 | 42,815 (Anot) | **42,805** |
+| IHTC 2024 hospital timetabling (IHTP) | i29 | 11,981 (Lajçi, Sylejmani) | **11,975** |
 | IHTC 2024 hospital timetabling (IHTP) | i30 | 36,559 (Lajçi, Sylejmani) | **36,552** |
 | PESPlib periodic timetabling | BL1 | 6,134,104 (Ramos) | **6,133,852** |
 
-"Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026 (i06, i11, BL1) and 8 December 2026 (i04, i09, i18, i19, i30).
+"Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026 (i06, i11, BL1), 8 December 2026 (i04, i09, i18, i19, i30) and 9 December 2026 (i14, i15, i17, i29).
 
 ## How they were found
 
