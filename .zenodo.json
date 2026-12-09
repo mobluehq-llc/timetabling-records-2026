@@ -1,7 +1,7 @@
 {
-  "title": "New best solutions for timetabling benchmarks: IHTC 2024 (eleven instances) and PESPlib BL1",
+  "title": "New best solutions for timetabling benchmarks: IHTC 2024 (thirteen instances) and PESPlib BL1",
   "upload_type": "dataset",
-  "description": "<p>Solutions that beat the best values listed on two public benchmark boards (lower is better). IHTC 2024 hospital timetabling: i04 1,864 (was 1,865), i06 10,669 (was 10,671), i09 6,516 (was 6,517), i11 25,934 (was 25,938), i14 9,321 (was 9,333), i15 12,246 (was 12,251), i17 39,675 (was 39,685), i18 37,614 (was 37,617), i19 42,805 (was 42,815), i29 11,975 (was 11,981), i30 36,552 (was 36,559). PESPlib periodic timetabling: BL1 6,133,852 (was 6,134,104). They were found with AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The IHTC solutions were checked with the official validator; the solution files are included.</p>",
+  "description": "<p>Solutions that beat the best values listed on two public benchmark boards (lower is better). IHTC 2024 hospital timetabling: i04 1,864 (was 1,865), i06 10,669 (was 10,671), i08 6,050 (was 6,060), i09 6,516 (was 6,517), i11 25,934 (was 25,938), i14 9,321 (was 9,333), i15 12,246 (was 12,251), i17 39,675 (was 39,685), i18 37,613 (was 37,617), i19 42,805 (was 42,815), i20 28,577 (was 28,586), i29 11,975 (was 11,981), i30 36,552 (was 36,559). PESPlib periodic timetabling: BL1 6,133,852 (was 6,134,104). They were found with AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The IHTC solutions were checked with the official validator; the solution files are included.</p>",
   "creators": [
     {
       "name": "Faust, Adam",
@@ -26,5 +26,5 @@
       "relation": "isSupplementTo"
     }
   ],
-  "version": "v1.2"
+  "version": "v1.3"
 }
