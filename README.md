@@ -1,14 +1,19 @@
-# New best solutions for three timetabling benchmarks
+# New best solutions for timetabling benchmarks
 
-Three solutions that beat the best values listed on two public benchmark boards. Lower is better on both.
+Solutions that beat the best values listed on two public benchmark boards. Lower is better on both.
 
 | Benchmark | Instance | Previous best | This record |
 |---|---|---|---|
 | IHTC 2024 hospital timetabling (IHTP) | i06 | 10,671 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **10,669** |
 | IHTC 2024 hospital timetabling (IHTP) | i11 | 25,938 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **25,934** |
+| IHTC 2024 hospital timetabling (IHTP) | i04 | 1,865 (Lajçi, Sylejmani) | **1,864** |
+| IHTC 2024 hospital timetabling (IHTP) | i09 | 6,517 (Lajçi, Sylejmani) | **6,516** |
+| IHTC 2024 hospital timetabling (IHTP) | i18 | 37,617 (Kratz, Pfau, Zschaler, Kosiol, Schürr) | **37,614** |
+| IHTC 2024 hospital timetabling (IHTP) | i19 | 42,815 (Anot) | **42,805** |
+| IHTC 2024 hospital timetabling (IHTP) | i30 | 36,559 (Lajçi, Sylejmani) | **36,552** |
 | PESPlib periodic timetabling | BL1 | 6,134,104 (Ramos) | **6,133,852** |
 
-"Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026.
+"Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026 (i06, i11, BL1) and 8 December 2026 (i04, i09, i18, i19, i30).
 
 ## How they were found
 
@@ -16,7 +21,7 @@ With AL, the automated learning software developed by MOBLUEHQ, using CP-SAT lar
 
 ## Check it yourself
 
-- **IHTP:** `solutions/sol_i06.json` and `solutions/sol_i11.json` are in the competition's JSON format. Score them with the official validator (IHTP_Validator.cc, on the competition site) and the public instances; it reports 0 violations and total costs 10669 and 25934.
+- **IHTP:** the `solutions/sol_i*.json` files are in the competition's JSON format. Score them with the official validator (IHTP_Validator.cc, on the competition site) and the public instances; it reports 0 violations and the total costs in the table.
 - **PESPlib:** `solutions/BL1-6133852.sol` uses the same format as the published BL1 solutions: one `activity; duration` line per activity, period 60. The objective is the weighted slack, sum of weight × (duration − lower bound), which is 6,133,852. It was checked by a separate program against the BL1 instance from PESPlib Set-02.
 
 ## Credit
