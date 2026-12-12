@@ -21,6 +21,10 @@ Solutions that beat the best values listed on two public benchmark boards. Lower
 
 "Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026 (i06, i11, BL1), 8 December 2026 (i04, i09, i18, i19, i30) and 9 December 2026 (i14, i15, i17, i29; i08, i20). For i18 the value shown improves the 37,614 previously listed under this record, for i20 (v1.4, 10 December 2026) the 28,577, and for i04 (v1.5, 10 December 2026) the 1,864.
 
+## Status
+
+On 12 December 2026 (v1.6), five IHTC values from this record are still the best listed on the official IHTP board: i04, i06, i09, i11 and i20. A sixth MOBLUEHQ value, i24 (33,219), was sent separately and is also listed. The other eight (i08, i14, i15, i17, i18, i19, i29, i30) have since been improved by S. Wang (12 December 2026); they were the best listed values when this record was published. PESPlib BL1 (6,133,852) is still the best listed value.
+
 ## How they were found
 
 With AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The solutions have been sent to both boards' maintainers.
