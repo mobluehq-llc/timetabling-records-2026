@@ -1,7 +1,7 @@
 {
-  "title": "New best solutions for timetabling benchmarks: IHTC 2024 (thirteen instances) and PESPlib BL1",
+  "title": "New best solutions for timetabling benchmarks: IHTC 2024 (26 instances listed as best) and PESPlib BL1",
   "upload_type": "dataset",
-  "description": "<p>Solutions that beat the best values listed on two public benchmark boards (lower is better). IHTC 2024 hospital timetabling: i04 1,862 (was 1,865), i06 10,669 (was 10,671), i08 6,050 (was 6,060), i09 6,516 (was 6,517), i11 25,934 (was 25,938), i14 9,321 (was 9,333), i15 12,246 (was 12,251), i17 39,675 (was 39,685), i18 37,613 (was 37,617), i19 42,805 (was 42,815), i20 28,566 (was 28,586), i29 11,975 (was 11,981), i30 36,552 (was 36,559). PESPlib periodic timetabling: BL1 6,133,852 (was 6,134,104). They were found with AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The IHTC solutions were checked with the official validator; the solution files are included. <strong>Status on 12 December 2026:</strong> five IHTC values from this record (i04, i06, i09, i11, i20) are still the best on the official IHTP board, as is a sixth MOBLUEHQ value, i24 (33,219), sent separately. The other eight (i08, i14, i15, i17, i18, i19, i29, i30) have since been improved by S. Wang (12 December 2026); they were the best listed values when published. PESPlib BL1 6,133,852 is still the best listed value.</p>",
+  "description": "<p>Solutions that are, or were when published, the best values listed on two public benchmark boards (lower is better). IHTC 2024 hospital timetabling: as of 19 December 2026 the official IHTP board lists Adam Faust, MOBLUEHQ, Inc. as best on 26 of its 60 instances (i04, i06, i09, i10, i11, i13, i15, i18, i20, i23, i24, i25, i28, i30, m07, m13, m14, m17, m18, m19, m21, m24, m25, m26, m29, m30). The solution files for these 26 are the ones the board lists, except m13 (31,115) and m24 (30,083), newer solutions sent to the board on 19 December 2026 and not yet listed. Earlier versions also included best-listed values for i08 (6,050), i14 (9,321), i17 (39,675), i19 (42,805) and i29 (11,975), since improved by others. PESPlib periodic timetabling: BL1 6,133,852 (was 6,134,104), listed as best. Found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. m13 and m24 were checked with the official validator (0 violations); the others are the board's listed files.</p>",
   "creators": [
     {
       "name": "Faust, Adam",
@@ -26,5 +26,5 @@
       "relation": "isSupplementTo"
     }
   ],
-  "version": "v1.6"
+  "version": "v1.7"
 }

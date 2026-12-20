@@ -1,37 +1,55 @@
 # New best solutions for timetabling benchmarks
 
-Solutions that beat the best values listed on two public benchmark boards. Lower is better on both.
+Solutions that are, or were when published, the best values listed on two public benchmark boards: the IHTC 2024 hospital timetabling board (ihtc2024.github.io/ihtp) and PESPlib (timpasslib.aalto.fi/pesplib.html). Lower is better on both.
 
-| Benchmark | Instance | Previous best | This record |
-|---|---|---|---|
-| IHTC 2024 hospital timetabling (IHTP) | i06 | 10,671 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **10,669** |
-| IHTC 2024 hospital timetabling (IHTP) | i11 | 25,938 (Ahssinou, Caye, Gawas, Nikzad, Pinçon) | **25,934** |
-| IHTC 2024 hospital timetabling (IHTP) | i04 | 1,865 (Lajçi, Sylejmani) | **1,862** |
-| IHTC 2024 hospital timetabling (IHTP) | i08 | 6,060 (Lajçi, Sylejmani) | **6,050** |
-| IHTC 2024 hospital timetabling (IHTP) | i09 | 6,517 (Lajçi, Sylejmani) | **6,516** |
-| IHTC 2024 hospital timetabling (IHTP) | i14 | 9,333 (Lajçi, Sylejmani) | **9,321** |
-| IHTC 2024 hospital timetabling (IHTP) | i15 | 12,251 (Lajçi, Sylejmani) | **12,246** |
-| IHTC 2024 hospital timetabling (IHTP) | i17 | 39,685 (Anot) | **39,675** |
-| IHTC 2024 hospital timetabling (IHTP) | i18 | 37,617 (Kratz, Pfau, Zschaler, Kosiol, Schürr) | **37,613** |
-| IHTC 2024 hospital timetabling (IHTP) | i19 | 42,815 (Anot) | **42,805** |
-| IHTC 2024 hospital timetabling (IHTP) | i20 | 28,586 (Lajçi, Sylejmani) | **28,566** |
-| IHTC 2024 hospital timetabling (IHTP) | i29 | 11,981 (Lajçi, Sylejmani) | **11,975** |
-| IHTC 2024 hospital timetabling (IHTP) | i30 | 36,559 (Lajçi, Sylejmani) | **36,552** |
-| PESPlib periodic timetabling | BL1 | 6,134,104 (Ramos) | **6,133,852** |
+## IHTC 2024 hospital timetabling (IHTP)
 
-"Previous best" is the value listed on the IHTP page (ihtc2024.github.io/ihtp) and the PESPlib page (timpasslib.aalto.fi/pesplib.html) on 7 December 2026 (i06, i11, BL1), 8 December 2026 (i04, i09, i18, i19, i30) and 9 December 2026 (i14, i15, i17, i29; i08, i20). For i18 the value shown improves the 37,614 previously listed under this record, for i20 (v1.4, 10 December 2026) the 28,577, and for i04 (v1.5, 10 December 2026) the 1,864.
+As of 19 December 2026 the official IHTP board lists Adam Faust, MOBLUEHQ, Inc. as best on 26 of its 60 instances. For these 26 instances, each solution file in `solutions/` is the one the board lists, except m13 and m24, which are newer, better solutions sent to the board on 19 December 2026 and not yet listed.
 
-## Status
+| Instance | Total cost | Status on the IHTP board |
+|---|---|---|
+| i04 | **1,862** | Best listed (since 11 Dec 2026) |
+| i06 | **10,669** | Best listed (since 7 Dec 2026) |
+| i09 | **6,516** | Best listed (since 9 Dec 2026) |
+| i10 | **20,415** | Best listed (since 15 Dec 2026) |
+| i11 | **25,934** | Best listed (since 7 Dec 2026) |
+| i13 | **17,190** | Best listed (since 17 Dec 2026) |
+| i15 | **12,166** | Best listed (since 15 Dec 2026) |
+| i18 | **37,556** | Best listed (since 18 Dec 2026) |
+| i20 | **28,564** | Best listed (since 16 Dec 2026) |
+| i23 | **36,658** | Best listed (since 16 Dec 2026) |
+| i24 | **33,219** | Best listed (since 7 Dec 2026) |
+| i25 | **10,932** | Best listed (since 17 Dec 2026) |
+| i28 | **74,722** | Best listed (since 16 Dec 2026) |
+| i30 | **36,309** | Best listed (since 19 Dec 2026) |
+| m07 | **7,161** | Best listed (since 13 Dec 2026) |
+| m13 | **31,115** | Sent 19 Dec 2026; improves our listed 31,118 |
+| m14 | **12,875** | Best listed (since 19 Dec 2026) |
+| m17 | **22,084** | Best listed (since 18 Dec 2026) |
+| m18 | **7,612** | Best listed (since 19 Dec 2026) |
+| m19 | **21,586** | Best listed (since 19 Dec 2026) |
+| m21 | **24,395** | Best listed (since 19 Dec 2026) |
+| m24 | **30,083** | Sent 19 Dec 2026; improves our listed 30,084 |
+| m25 | **33,552** | Best listed (since 19 Dec 2026) |
+| m26 | **69,245** | Best listed (since 19 Dec 2026) |
+| m29 | **46,703** | Best listed (since 17 Dec 2026) |
+| m30 | **30,659** | Best listed (since 18 Dec 2026) |
 
-On 12 December 2026 (v1.6), five IHTC values from this record are still the best listed on the official IHTP board: i04, i06, i09, i11 and i20. A sixth MOBLUEHQ value, i24 (33,219), was sent separately and is also listed. The other eight (i08, i14, i15, i17, i18, i19, i29, i30) have since been improved by S. Wang (12 December 2026); they were the best listed values when this record was published. PESPlib BL1 (6,133,852) is still the best listed value.
+Earlier versions of this record also included best-listed values for i08 (6,050), i14 (9,321), i17 (39,675), i19 (42,805) and i29 (11,975). They were the best listed values when published and have since been improved by others; their files remain in `solutions/`.
+
+## PESPlib periodic timetabling
+
+| Instance | Previous best | This record |
+|---|---|---|
+| BL1 | 6,134,104 (Ramos) | **6,133,852** |
 
 ## How they were found
 
-With AL, the automated learning software developed by MOBLUEHQ, using CP-SAT large-neighbourhood search. The solutions have been sent to both boards' maintainers.
+Found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers.
 
 ## Check it yourself
 
-- **IHTP:** the `solutions/sol_i*.json` files are in the competition's JSON format. Score them with the official validator (IHTP_Validator.cc, on the competition site) and the public instances; it reports 0 violations and the total costs in the table.
+- **IHTP:** the `solutions/sol_*.json` files are in the competition's JSON format. Score them with the official validator (IHTP_Validator.cc, on the competition site) and the public instances. For m13 and m24 the official validator reports 0 violations and the costs shown; the other 24 files in the table are the ones the board lists, at the costs shown.
 - **PESPlib:** `solutions/BL1-6133852.sol` uses the same format as the published BL1 solutions: one `activity; duration` line per activity, period 60. The objective is the weighted slack, sum of weight × (duration − lower bound), which is 6,133,852. It was checked by a separate program against the BL1 instance from PESPlib Set-02.
 
 ## Credit
