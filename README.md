@@ -56,6 +56,18 @@ Found with AL, the automated learning software developed by MOBLUEHQ, using stoc
 
 IHTC 2024 instances and validator: Ceschia, Rosati, Schaerf, Smet, Vanden Berghe and Zanazzo (CC BY 4.0). PESPlib: Goerigk and Schöbel; previous BL1 solution by Ramos.
 
+Our hospital plans were improved starting from plans that other teams had posted on the IHTC 2024 board:
+
+- Sangyeon Wang: i10, i13, i15, i18, i23, i25, i28, i30, m13, m14, m17, m18, m21, m24, m25, m26, m29, m30
+- Uran Lajçi and Kadri Sylejmani (University of Prishtina): i04, i08, i09, i14, i20, i29, m07, m19
+- Listed on the board under Nohaila Ahssinou, Flore Caye, Prakash Gawas, Erfaneh Nikzad and Camille Pinçon: i06, i11
+- Anot: i17, i19
+- mizopl: i24
+
+22 of these 31 plans keep every patient's day and room from a plan that team had posted; the other nine keep at least 94% of them. Earlier versions of i18 in this record started from a plan by Kratz, Pfau, Zschaler, Kosiol and Schürr.
+
+The board states no licence for submitted plans. Our CC BY 4.0 licence covers only our own contribution to these files, not the work of those teams.
+
 ## Author and licence
 
-Adam Faust, MOBLUEHQ, Inc. Solution files released under CC-BY-4.0.
+Adam Faust, MOBLUEHQ, Inc. Our own contribution to the solution files is released under CC BY 4.0. Work by others that we started from stays theirs.
